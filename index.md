@@ -1,8 +1,8 @@
 ---
-title: Birthchat
+title: MeetPath
 ---
 
-# Birthchat
+# MeetPath
 
 Meet face-verified real people, see your match score and chat safely.
 

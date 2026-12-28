@@ -1,22 +1,22 @@
 ---
-title: Birthchat – KVKK Aydınlatma Metni / Personal Data Notice
+title: MeetPath – KVKK Aydınlatma Metni / Personal Data Notice
 ---
 
-# Birthchat – KVKK Aydınlatma Metni / Personal Data Notice
+# MeetPath – KVKK Aydınlatma Metni / Personal Data Notice
 
 [English](#en) · [Türkçe](#tr)
 
 <a id="en"></a>
 
-## Birthchat Personal Data Notice (KVKK)
+## MeetPath Personal Data Notice (KVKK)
 
 Last updated: 20.11.2026
 
-This notice is provided under Article 10 of the Turkish Personal Data Protection Law No. 6698 ("KVKK") to inform users of the Birthchat app.
+This notice is provided under Article 10 of the Turkish Personal Data Protection Law No. 6698 ("KVKK") to inform users of the MeetPath app.
 
 
 ### 1. Data controller
-Necati Şen ("Birthchat"). Contact: birthchathelp@gmail.com
+Necati Şen ("MeetPath"). Contact: birthchathelp@gmail.com
 
 
 ### 2. Personal data processed
@@ -63,15 +63,15 @@ Send your request from your registered email address to birthchathelp@gmail.com.
 
 <a id="tr"></a>
 
-## Birthchat KVKK Aydınlatma Metni
+## MeetPath KVKK Aydınlatma Metni
 
 Son güncelleme: 20.11.2026
 
-Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun ("KVKK") 10. maddesi uyarınca, Birthchat uygulamasını kullanan kişileri bilgilendirmek amacıyla hazırlanmıştır.
+Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun ("KVKK") 10. maddesi uyarınca, MeetPath uygulamasını kullanan kişileri bilgilendirmek amacıyla hazırlanmıştır.
 
 
 ### 1. Veri sorumlusu
-Necati Şen ("Birthchat"). İletişim: birthchathelp@gmail.com
+Necati Şen ("MeetPath"). İletişim: birthchathelp@gmail.com
 
 
 ### 2. İşlenen kişisel veriler

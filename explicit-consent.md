@@ -1,14 +1,14 @@
 ---
-title: Birthchat – Açık Rıza Metni / Explicit Consent
+title: MeetPath – Açık Rıza Metni / Explicit Consent
 ---
 
-# Birthchat – Açık Rıza Metni / Explicit Consent
+# MeetPath – Açık Rıza Metni / Explicit Consent
 
 [English](#en) · [Türkçe](#tr)
 
 <a id="en"></a>
 
-## Birthchat Explicit Consent
+## MeetPath Explicit Consent
 
 Last updated: 20.11.2026
 
@@ -30,7 +30,7 @@ If I add religion to my profile, I consent to it being shown to other users on m
 
 <a id="tr"></a>
 
-## Birthchat Açık Rıza Metni
+## MeetPath Açık Rıza Metni
 
 Son güncelleme: 20.11.2026
 

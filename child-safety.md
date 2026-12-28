@@ -1,24 +1,24 @@
 ---
-title: Birthchat – Child Safety Standards
+title: MeetPath – Child Safety Standards
 ---
 
-# Birthchat – Child Safety Standards
+# MeetPath – Child Safety Standards
 
 [English](#en) · [Türkçe](#tr) · [Deutsch](#de) · [Français](#fr) · [Español](#es) · [Русский](#ru) · [العربية](#ar)
 
 <a id="en"></a>
 
-## Birthchat Child Safety Standards
+## MeetPath Child Safety Standards
 
 Last updated: 18.11.2026
 
 
 ### 1. Zero tolerance
-Birthchat has zero tolerance for child sexual abuse and exploitation (CSAE) and child sexual abuse material (CSAM). Sharing, requesting or promoting such content, or attempting to contact minors inappropriately, is strictly prohibited.
+MeetPath has zero tolerance for child sexual abuse and exploitation (CSAE) and child sexual abuse material (CSAM). Sharing, requesting or promoting such content, or attempting to contact minors inappropriately, is strictly prohibited.
 
 
 ### 2. Adults only
-Birthchat is only for people aged 18 and over. A date of birth is required at sign-up and anyone under 18 cannot create an account. Accounts found to belong to minors are closed immediately.
+MeetPath is only for people aged 18 and over. A date of birth is required at sign-up and anyone under 18 cannot create an account. Accounts found to belong to minors are closed immediately.
 
 
 ### 3. Prevention
@@ -48,17 +48,17 @@ For questions about our child-safety practices: birthchathelp@gmail.com
 
 <a id="tr"></a>
 
-## Birthchat Çocuk Güvenliği Standartları
+## MeetPath Çocuk Güvenliği Standartları
 
 Son güncelleme: 18.11.2026
 
 
 ### 1. Sıfır tolerans
-Birthchat, çocukların cinsel istismarı ve sömürüsüne (CSAE) ve çocuk cinsel istismarı materyaline (CSAM) karşı sıfır tolerans uygular. Bu tür içeriği paylaşmak, istemek, tanıtmak veya çocuklarla uygunsuz iletişim kurmaya çalışmak kesinlikle yasaktır.
+MeetPath, çocukların cinsel istismarı ve sömürüsüne (CSAE) ve çocuk cinsel istismarı materyaline (CSAM) karşı sıfır tolerans uygular. Bu tür içeriği paylaşmak, istemek, tanıtmak veya çocuklarla uygunsuz iletişim kurmaya çalışmak kesinlikle yasaktır.
 
 
 ### 2. Yalnızca yetişkinler
-Birthchat yalnızca 18 yaş ve üzeri kişiler içindir. Kayıt sırasında doğum tarihi istenir ve 18 yaşından küçükler hesap açamaz. Reşit olmadığı anlaşılan hesaplar derhal kapatılır.
+MeetPath yalnızca 18 yaş ve üzeri kişiler içindir. Kayıt sırasında doğum tarihi istenir ve 18 yaşından küçükler hesap açamaz. Reşit olmadığı anlaşılan hesaplar derhal kapatılır.
 
 
 ### 3. Önleme
@@ -88,17 +88,17 @@ CSAE/CSAM içeren veya buna yönelik her içerik kaldırılır, ilgili hesap kal
 
 <a id="de"></a>
 
-## Birthchat Kinderschutzstandards
+## MeetPath Kinderschutzstandards
 
 Zuletzt aktualisiert: 18.11.2026
 
 
 ### 1. Null Toleranz
-Birthchat toleriert keinerlei sexuellen Missbrauch und Ausbeutung von Kindern (CSAE) sowie Darstellungen sexuellen Kindesmissbrauchs (CSAM). Das Teilen, Anfordern oder Bewerben solcher Inhalte sowie unangemessene Kontaktversuche zu Minderjährigen sind streng verboten.
+MeetPath toleriert keinerlei sexuellen Missbrauch und Ausbeutung von Kindern (CSAE) sowie Darstellungen sexuellen Kindesmissbrauchs (CSAM). Das Teilen, Anfordern oder Bewerben solcher Inhalte sowie unangemessene Kontaktversuche zu Minderjährigen sind streng verboten.
 
 
 ### 2. Nur für Erwachsene
-Birthchat ist nur für Personen ab 18 Jahren. Bei der Registrierung ist das Geburtsdatum anzugeben; unter 18-Jährige können kein Konto erstellen. Konten von Minderjährigen werden sofort geschlossen.
+MeetPath ist nur für Personen ab 18 Jahren. Bei der Registrierung ist das Geburtsdatum anzugeben; unter 18-Jährige können kein Konto erstellen. Konten von Minderjährigen werden sofort geschlossen.
 
 
 ### 3. Prävention
@@ -128,17 +128,17 @@ Fragen zu unseren Kinderschutzmaßnahmen: birthchathelp@gmail.com
 
 <a id="fr"></a>
 
-## Normes de sécurité des enfants de Birthchat
+## Normes de sécurité des enfants de MeetPath
 
 Dernière mise à jour : 18.11.2026
 
 
 ### 1. Tolérance zéro
-Birthchat applique une tolérance zéro envers l'abus et l'exploitation sexuels des enfants (CSAE) et les contenus d'abus sexuels sur enfants (CSAM). Partager, demander ou promouvoir de tels contenus, ou tenter de contacter des mineurs de manière inappropriée, est strictement interdit.
+MeetPath applique une tolérance zéro envers l'abus et l'exploitation sexuels des enfants (CSAE) et les contenus d'abus sexuels sur enfants (CSAM). Partager, demander ou promouvoir de tels contenus, ou tenter de contacter des mineurs de manière inappropriée, est strictement interdit.
 
 
 ### 2. Réservé aux adultes
-Birthchat est réservée aux personnes de 18 ans et plus. La date de naissance est demandée à l'inscription et les moins de 18 ans ne peuvent pas créer de compte. Les comptes appartenant à des mineurs sont fermés immédiatement.
+MeetPath est réservée aux personnes de 18 ans et plus. La date de naissance est demandée à l'inscription et les moins de 18 ans ne peuvent pas créer de compte. Les comptes appartenant à des mineurs sont fermés immédiatement.
 
 
 ### 3. Prévention
@@ -168,17 +168,17 @@ Pour toute question sur nos pratiques de sécurité des enfants : birthchathelp@
 
 <a id="es"></a>
 
-## Normas de seguridad infantil de Birthchat
+## Normas de seguridad infantil de MeetPath
 
 Última actualización: 18.11.2026
 
 
 ### 1. Tolerancia cero
-Birthchat aplica tolerancia cero al abuso y la explotación sexual infantil (CSAE) y al material de abuso sexual infantil (CSAM). Está estrictamente prohibido compartir, solicitar o promover dicho contenido, o intentar contactar con menores de forma inapropiada.
+MeetPath aplica tolerancia cero al abuso y la explotación sexual infantil (CSAE) y al material de abuso sexual infantil (CSAM). Está estrictamente prohibido compartir, solicitar o promover dicho contenido, o intentar contactar con menores de forma inapropiada.
 
 
 ### 2. Solo adultos
-Birthchat es solo para mayores de 18 años. Se pide la fecha de nacimiento al registrarse y los menores de 18 no pueden crear una cuenta. Las cuentas de menores se cierran de inmediato.
+MeetPath es solo para mayores de 18 años. Se pide la fecha de nacimiento al registrarse y los menores de 18 no pueden crear una cuenta. Las cuentas de menores se cierran de inmediato.
 
 
 ### 3. Prevención
@@ -208,17 +208,17 @@ Para preguntas sobre nuestras prácticas de seguridad infantil: birthchathelp@gm
 
 <a id="ru"></a>
 
-## Стандарты безопасности детей Birthchat
+## Стандарты безопасности детей MeetPath
 
 Последнее обновление: 18.11.2026
 
 
 ### 1. Нулевая терпимость
-Birthchat придерживается нулевой терпимости к сексуальному насилию и эксплуатации детей (CSAE) и материалам сексуального насилия над детьми (CSAM). Публикация, запрос или распространение таких материалов, а также попытки ненадлежащего контакта с несовершеннолетними строго запрещены.
+MeetPath придерживается нулевой терпимости к сексуальному насилию и эксплуатации детей (CSAE) и материалам сексуального насилия над детьми (CSAM). Публикация, запрос или распространение таких материалов, а также попытки ненадлежащего контакта с несовершеннолетними строго запрещены.
 
 
 ### 2. Только для взрослых
-Birthchat предназначен только для лиц от 18 лет. При регистрации требуется дата рождения, лица младше 18 лет не могут создать аккаунт. Аккаунты несовершеннолетних немедленно закрываются.
+MeetPath предназначен только для лиц от 18 лет. При регистрации требуется дата рождения, лица младше 18 лет не могут создать аккаунт. Аккаунты несовершеннолетних немедленно закрываются.
 
 
 ### 3. Профилактика
@@ -249,13 +249,13 @@ Birthchat предназначен только для лиц от 18 лет. П
 <a id="ar"></a>
 <div dir="rtl" markdown="1">
 
-## معايير سلامة الأطفال في Birthchat
+## معايير سلامة الأطفال في MeetPath
 
 آخر تحديث: 18.11.2026
 
 
 ### 1. عدم التسامح مطلقًا
-يطبّق Birthchat سياسة عدم التسامح مطلقًا مع الاعتداء الجنسي على الأطفال واستغلالهم (CSAE) ومواد الاعتداء الجنسي على الأطفال (CSAM). يُحظر تمامًا نشر هذا المحتوى أو طلبه أو الترويج له، أو محاولة التواصل مع القاصرين بشكل غير لائق.
+يطبّق MeetPath سياسة عدم التسامح مطلقًا مع الاعتداء الجنسي على الأطفال واستغلالهم (CSAE) ومواد الاعتداء الجنسي على الأطفال (CSAM). يُحظر تمامًا نشر هذا المحتوى أو طلبه أو الترويج له، أو محاولة التواصل مع القاصرين بشكل غير لائق.
 
 
 ### 2. للبالغين فقط

@@ -1,20 +1,20 @@
 ---
-title: Birthchat – Privacy Policy
+title: MeetPath – Privacy Policy
 ---
 
-# Birthchat – Privacy Policy
+# MeetPath – Privacy Policy
 
 [English](#en) · [Türkçe](#tr) · [Deutsch](#de) · [Français](#fr) · [Español](#es) · [Русский](#ru) · [العربية](#ar)
 
 <a id="en"></a>
 
-## Birthchat Privacy Policy
+## MeetPath Privacy Policy
 
 Last updated: 23.11.2026
 
 
 ### 1. Scope
-This policy explains how your personal data is processed when you use the Birthchat mobile app. Birthchat is only for users aged 18 and over.
+This policy explains how your personal data is processed when you use the MeetPath mobile app. MeetPath is only for users aged 18 and over.
 
 
 ### 2. Data we collect
@@ -55,7 +55,7 @@ Connections are encrypted, message texts are stored encrypted (AES-256) and data
 
 
 ### 10. Children
-Birthchat is not intended for anyone under 18. Such accounts are deleted when identified.
+MeetPath is not intended for anyone under 18. Such accounts are deleted when identified.
 
 
 ### 11. Changes and contact
@@ -65,13 +65,13 @@ We may update this policy and will announce important changes in the app. Contac
 
 <a id="tr"></a>
 
-## Birthchat Gizlilik Politikası
+## MeetPath Gizlilik Politikası
 
 Son güncelleme: 23.11.2026
 
 
 ### 1. Kapsam
-Bu politika, Birthchat mobil uygulamasını kullandığınızda kişisel verilerinizin nasıl işlendiğini açıklar. Birthchat yalnızca 18 yaş ve üzeri kullanıcılar içindir.
+Bu politika, MeetPath mobil uygulamasını kullandığınızda kişisel verilerinizin nasıl işlendiğini açıklar. MeetPath yalnızca 18 yaş ve üzeri kullanıcılar içindir.
 
 
 ### 2. Topladığımız veriler
@@ -112,7 +112,7 @@ Bağlantılar şifrelidir; mesaj metinleri veritabanında AES-256 ile şifreli s
 
 
 ### 10. Çocuklar
-Birthchat 18 yaşından küçükler için değildir. Böyle bir hesap fark edildiğinde silinir.
+MeetPath 18 yaşından küçükler için değildir. Böyle bir hesap fark edildiğinde silinir.
 
 
 ### 11. Değişiklikler ve iletişim
@@ -122,13 +122,13 @@ Bu politikayı güncelleyebiliriz; önemli değişiklikleri uygulama içinde duy
 
 <a id="de"></a>
 
-## Birthchat Datenschutzerklärung
+## MeetPath Datenschutzerklärung
 
 Zuletzt aktualisiert: 23.11.2026
 
 
 ### 1. Geltungsbereich
-Diese Erklärung beschreibt, wie deine personenbezogenen Daten bei der Nutzung der Birthchat-App verarbeitet werden. Birthchat ist nur für Personen ab 18 Jahren.
+Diese Erklärung beschreibt, wie deine personenbezogenen Daten bei der Nutzung der MeetPath-App verarbeitet werden. MeetPath ist nur für Personen ab 18 Jahren.
 
 
 ### 2. Welche Daten wir erheben
@@ -169,7 +169,7 @@ Verbindungen sind verschlüsselt, Nachrichtentexte werden verschlüsselt (AES-25
 
 
 ### 10. Minderjährige
-Birthchat richtet sich nicht an Personen unter 18. Solche Konten werden gelöscht.
+MeetPath richtet sich nicht an Personen unter 18. Solche Konten werden gelöscht.
 
 
 ### 11. Änderungen und Kontakt
@@ -179,13 +179,13 @@ Wir können diese Erklärung anpassen und kündigen wichtige Änderungen in der 
 
 <a id="fr"></a>
 
-## Politique de confidentialité de Birthchat
+## Politique de confidentialité de MeetPath
 
 Dernière mise à jour : 23.11.2026
 
 
 ### 1. Champ d'application
-Cette politique explique comment vos données personnelles sont traitées lorsque vous utilisez l'application Birthchat. Birthchat est réservée aux personnes de 18 ans et plus.
+Cette politique explique comment vos données personnelles sont traitées lorsque vous utilisez l'application MeetPath. MeetPath est réservée aux personnes de 18 ans et plus.
 
 
 ### 2. Données collectées
@@ -226,7 +226,7 @@ Les connexions sont chiffrées, les textes des messages sont stockés chiffrés 
 
 
 ### 10. Mineurs
-Birthchat n'est pas destinée aux moins de 18 ans. Ces comptes sont supprimés.
+MeetPath n'est pas destinée aux moins de 18 ans. Ces comptes sont supprimés.
 
 
 ### 11. Modifications et contact
@@ -236,13 +236,13 @@ Nous pouvons mettre à jour cette politique et annoncerons les changements impor
 
 <a id="es"></a>
 
-## Política de privacidad de Birthchat
+## Política de privacidad de MeetPath
 
 Última actualización: 23.11.2026
 
 
 ### 1. Alcance
-Esta política explica cómo se tratan tus datos personales al usar la app Birthchat. Birthchat es solo para mayores de 18 años.
+Esta política explica cómo se tratan tus datos personales al usar la app MeetPath. MeetPath es solo para mayores de 18 años.
 
 
 ### 2. Datos que recogemos
@@ -283,7 +283,7 @@ Las conexiones están cifradas, los textos de los mensajes se guardan cifrados (
 
 
 ### 10. Menores
-Birthchat no está dirigida a menores de 18 años. Esas cuentas se eliminan.
+MeetPath no está dirigida a menores de 18 años. Esas cuentas se eliminan.
 
 
 ### 11. Cambios y contacto
@@ -293,13 +293,13 @@ Podemos actualizar esta política y anunciaremos los cambios importantes en la a
 
 <a id="ru"></a>
 
-## Политика конфиденциальности Birthchat
+## Политика конфиденциальности MeetPath
 
 Последнее обновление: 23.11.2026
 
 
 ### 1. Область применения
-Эта политика описывает, как обрабатываются ваши персональные данные при использовании приложения Birthchat. Birthchat предназначен только для лиц от 18 лет.
+Эта политика описывает, как обрабатываются ваши персональные данные при использовании приложения MeetPath. MeetPath предназначен только для лиц от 18 лет.
 
 
 ### 2. Какие данные мы собираем
@@ -340,7 +340,7 @@ Podemos actualizar esta política y anunciaremos los cambios importantes en la a
 
 
 ### 10. Несовершеннолетние
-Birthchat не предназначен для лиц младше 18 лет. Такие аккаунты удаляются.
+MeetPath не предназначен для лиц младше 18 лет. Такие аккаунты удаляются.
 
 
 ### 11. Изменения и контакты
@@ -351,13 +351,13 @@ Birthchat не предназначен для лиц младше 18 лет. Т
 <a id="ar"></a>
 <div dir="rtl" markdown="1">
 
-## سياسة الخصوصية لتطبيق Birthchat
+## سياسة الخصوصية لتطبيق MeetPath
 
 آخر تحديث: 23.11.2026
 
 
 ### 1. النطاق
-توضح هذه السياسة كيفية معالجة بياناتك الشخصية عند استخدام تطبيق Birthchat. التطبيق مخصص فقط لمن هم في سن 18 عامًا فأكثر.
+توضح هذه السياسة كيفية معالجة بياناتك الشخصية عند استخدام تطبيق MeetPath. التطبيق مخصص فقط لمن هم في سن 18 عامًا فأكثر.
 
 
 ### 2. البيانات التي نجمعها

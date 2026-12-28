@@ -1,8 +1,8 @@
 ---
-title: Birthchat – Delete your account
+title: MeetPath – Delete your account
 ---
 
-# Delete your Birthchat account
+# Delete your MeetPath account
 
 [English](#en) · [Türkçe](#tr)
 
@@ -11,7 +11,7 @@ title: Birthchat – Delete your account
 ## English
 
 **In the app (fastest):**
-1. Open Birthchat and sign in.
+1. Open MeetPath and sign in.
 2. Go to **Profile → Settings (⚙️)**.
 3. Tap **Delete Account** and confirm.
 
@@ -27,7 +27,7 @@ title: Birthchat – Delete your account
 ## Türkçe
 
 **Uygulama içinden (en hızlı yol):**
-1. Birthchat'i açın ve giriş yapın.
+1. MeetPath'i açın ve giriş yapın.
 2. **Profil → Ayarlar (⚙️)** bölümüne gidin.
 3. **Hesabı Sil**'e dokunun ve onaylayın.
 
