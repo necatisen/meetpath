@@ -10,7 +10,7 @@ title: MeetPath – Privacy Policy
 
 ## MeetPath Privacy Policy
 
-Last updated: 31.12.2026
+Last updated: 01.01.2027
 
 
 ### 1. Scope
@@ -35,7 +35,7 @@ Performance of our service contract, your consent (location, face verification, 
 
 
 ### 5. Service providers
-Data is hosted on Supabase in the European Union (Frankfurt). Notifications are delivered via the Expo push service, Google sign-in is handled by Google and image moderation (when enabled) by Sightengine. These providers only use data to provide their service.
+Data is hosted on Supabase in the European Union (Frankfurt). Notifications are delivered via the Expo push service, Google sign-in is handled by Google and image moderation (when enabled) by Sightengine. These providers only use data to provide their service. We may send announcements about new versions and the service by notification or email (Gmail); you can turn them off in Settings, and emails also with the link in the email.
 
 
 ### 6. What other users see
@@ -67,7 +67,7 @@ We may update this policy and will announce important changes in the app. Contac
 
 ## MeetPath Gizlilik Politikası
 
-Son güncelleme: 31.12.2026
+Son güncelleme: 01.01.2027
 
 
 ### 1. Kapsam
@@ -92,7 +92,7 @@ Hizmet sözleşmesinin ifası, açık rızanız (konum, yüz doğrulama, hassas 
 
 
 ### 5. Hizmet sağlayıcılar
-Veriler Supabase altyapısında, Avrupa Birliği'nde (Frankfurt) barındırılır. Bildirimler Expo push hizmeti, Google ile giriş Google tarafından, görsel denetimi (etkinse) Sightengine tarafından işlenir. Bu sağlayıcılar verileri yalnızca hizmeti sunmak için kullanır.
+Veriler Supabase altyapısında, Avrupa Birliği'nde (Frankfurt) barındırılır. Bildirimler Expo push hizmeti, Google ile giriş Google tarafından, görsel denetimi (etkinse) Sightengine tarafından işlenir. Bu sağlayıcılar verileri yalnızca hizmeti sunmak için kullanır. Yeni sürüm ve hizmet duyurularını bildirim veya e-posta (Gmail) ile gönderebiliriz; bunları Ayarlar'dan, e-postaları ayrıca e-postadaki bağlantıdan kapatabilirsiniz.
 
 
 ### 6. Diğer kullanıcılar ne görür
@@ -124,7 +124,7 @@ Bu politikayı güncelleyebiliriz; önemli değişiklikleri uygulama içinde duy
 
 ## MeetPath Datenschutzerklärung
 
-Zuletzt aktualisiert: 31.12.2026
+Zuletzt aktualisiert: 01.01.2027
 
 
 ### 1. Geltungsbereich
@@ -149,7 +149,7 @@ Vertragserfüllung, deine Einwilligung (Standort, Gesichtsverifizierung, sensibl
 
 
 ### 5. Dienstleister
-Die Daten werden bei Supabase in der EU (Frankfurt) gehostet. Benachrichtigungen laufen über den Expo-Push-Dienst, die Google-Anmeldung über Google, die Bildmoderation (falls aktiv) über Sightengine. Diese Anbieter nutzen die Daten nur zur Erbringung ihres Dienstes.
+Die Daten werden bei Supabase in der EU (Frankfurt) gehostet. Benachrichtigungen laufen über den Expo-Push-Dienst, die Google-Anmeldung über Google, die Bildmoderation (falls aktiv) über Sightengine. Diese Anbieter nutzen die Daten nur zur Erbringung ihres Dienstes. Ankündigungen zu neuen Versionen und zum Dienst senden wir eventuell per Benachrichtigung oder E-Mail (Gmail); du kannst sie in den Einstellungen abschalten, E-Mails auch über den Link in der E-Mail.
 
 
 ### 6. Was andere sehen
@@ -181,7 +181,7 @@ Wir können diese Erklärung anpassen und kündigen wichtige Änderungen in der 
 
 ## Politique de confidentialité de MeetPath
 
-Dernière mise à jour : 31.12.2026
+Dernière mise à jour : 01.01.2027
 
 
 ### 1. Champ d'application
@@ -206,7 +206,7 @@ Exécution du contrat, votre consentement (localisation, vérification faciale, 
 
 
 ### 5. Prestataires
-Les données sont hébergées chez Supabase dans l'Union européenne (Francfort). Les notifications passent par le service Expo Push, la connexion Google par Google et la modération d'images (si activée) par Sightengine.
+Les données sont hébergées chez Supabase dans l'Union européenne (Francfort). Les notifications passent par le service Expo Push, la connexion Google par Google et la modération d'images (si activée) par Sightengine. Nous pouvons envoyer des annonces sur les nouvelles versions et le service par notification ou e-mail (Gmail) ; vous pouvez les désactiver dans les Paramètres, et les e-mails aussi via le lien qu'ils contiennent.
 
 
 ### 6. Ce que voient les autres
@@ -238,7 +238,7 @@ Nous pouvons mettre à jour cette politique et annoncerons les changements impor
 
 ## Política de privacidad de MeetPath
 
-Última actualización: 31.12.2026
+Última actualización: 01.01.2027
 
 
 ### 1. Alcance
@@ -263,7 +263,7 @@ Ejecución del contrato, tu consentimiento (ubicación, verificación facial, da
 
 
 ### 5. Proveedores
-Los datos se alojan en Supabase en la Unión Europea (Fráncfort). Las notificaciones usan el servicio Expo Push, el inicio con Google lo gestiona Google y la moderación de imágenes (si está activa) Sightengine.
+Los datos se alojan en Supabase en la Unión Europea (Fráncfort). Las notificaciones usan el servicio Expo Push, el inicio con Google lo gestiona Google y la moderación de imágenes (si está activa) Sightengine. Podemos enviar anuncios sobre nuevas versiones y el servicio por notificación o correo (Gmail); puedes desactivarlos en Ajustes y los correos también con el enlace que incluyen.
 
 
 ### 6. Lo que ven los demás
@@ -295,7 +295,7 @@ Podemos actualizar esta política y anunciaremos los cambios importantes en la a
 
 ## Политика конфиденциальности MeetPath
 
-Последнее обновление: 31.12.2026
+Последнее обновление: 01.01.2027
 
 
 ### 1. Область применения
@@ -320,7 +320,7 @@ Podemos actualizar esta política y anunciaremos los cambios importantes en la a
 
 
 ### 5. Поставщики услуг
-Данные размещаются в Supabase в Европейском союзе (Франкфурт). Уведомления доставляет сервис Expo Push, вход через Google обрабатывает Google, модерацию изображений (если включена) — Sightengine.
+Данные размещаются в Supabase в Европейском союзе (Франкфурт). Уведомления доставляет сервис Expo Push, вход через Google обрабатывает Google, модерацию изображений (если включена) — Sightengine. Мы можем присылать объявления о новых версиях и работе сервиса в уведомлениях или по почте (Gmail); их можно отключить в настройках, а письма — также по ссылке в письме.
 
 
 ### 6. Что видят другие пользователи
@@ -353,7 +353,7 @@ MeetPath не предназначен для лиц младше 18 лет. Т�
 
 ## سياسة الخصوصية لتطبيق MeetPath
 
-آخر تحديث: 31.12.2026
+آخر تحديث: 01.01.2027
 
 
 ### 1. النطاق
@@ -378,7 +378,7 @@ MeetPath не предназначен для лиц младше 18 лет. Т�
 
 
 ### 5. مقدمو الخدمات
-تُستضاف البيانات لدى Supabase في الاتحاد الأوروبي (فرانكفورت). تُرسل الإشعارات عبر خدمة Expo Push، ويتولى Google تسجيل الدخول عبر Google، وتتولى Sightengine مراقبة الصور (عند تفعيلها).
+تُستضاف البيانات لدى Supabase في الاتحاد الأوروبي (فرانكفورت). تُرسل الإشعارات عبر خدمة Expo Push، ويتولى Google تسجيل الدخول عبر Google، وتتولى Sightengine مراقبة الصور (عند تفعيلها). قد نرسل إعلانات عن الإصدارات الجديدة والخدمة عبر الإشعارات أو البريد (Gmail)، ويمكنك إيقافها من الإعدادات، وإيقاف الرسائل أيضًا من الرابط الموجود فيها.
 
 
 ### 6. ما يراه الآخرون

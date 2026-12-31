@@ -10,7 +10,7 @@ title: MeetPath – Terms of Use
 
 ## MeetPath Terms of Use
 
-Last updated: 31.12.2026
+Last updated: 01.01.2027
 
 
 ### 1. Acceptance
@@ -62,7 +62,7 @@ SupportMeetPath@gmail.com
 
 ## MeetPath Kullanım Koşulları
 
-Son güncelleme: 31.12.2026
+Son güncelleme: 01.01.2027
 
 
 ### 1. Kabul
@@ -114,7 +114,7 @@ SupportMeetPath@gmail.com
 
 ## MeetPath Nutzungsbedingungen
 
-Zuletzt aktualisiert: 31.12.2026
+Zuletzt aktualisiert: 01.01.2027
 
 
 ### 1. Zustimmung
@@ -166,7 +166,7 @@ SupportMeetPath@gmail.com
 
 ## Conditions d'utilisation de MeetPath
 
-Dernière mise à jour : 31.12.2026
+Dernière mise à jour : 01.01.2027
 
 
 ### 1. Acceptation
@@ -218,7 +218,7 @@ SupportMeetPath@gmail.com
 
 ## Términos de uso de MeetPath
 
-Última actualización: 31.12.2026
+Última actualización: 01.01.2027
 
 
 ### 1. Aceptación
@@ -270,7 +270,7 @@ SupportMeetPath@gmail.com
 
 ## Условия использования MeetPath
 
-Последнее обновление: 31.12.2026
+Последнее обновление: 01.01.2027
 
 
 ### 1. Согласие
@@ -323,7 +323,7 @@ SupportMeetPath@gmail.com
 
 ## شروط استخدام MeetPath
 
-آخر تحديث: 31.12.2026
+آخر تحديث: 01.01.2027
 
 
 ### 1. القبول

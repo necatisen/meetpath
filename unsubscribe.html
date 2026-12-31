@@ -1,0 +1,30 @@
+---
+layout: default
+title: MeetPath – Announcement emails
+---
+<div id="unsub" style="text-align:center;padding:1em 0">
+<h2 id="u-title"></h2>
+<p id="u-text"></p>
+<button id="u-btn" type="button" style="border:0;border-radius:24px;padding:14px 28px;font-size:1em;font-weight:700;color:#fff;background:#C026D3;cursor:pointer"></button>
+</div>
+<script>
+(function () {
+  var T = {"en":["Stop announcement emails","You will no longer get announcements by email. Security emails such as password resets are still sent.","Stop emails","Done. You will not get announcement emails any more.","This link is not valid. You can turn the emails off in the app: Settings → Announcements."],"tr":["Duyuru e-postalarını durdur","Artık e-postayla duyuru almazsın. Şifre sıfırlama gibi güvenlik e-postaları gelmeye devam eder.","E-postaları durdur","Tamam. Artık duyuru e-postası almayacaksın.","Bu bağlantı geçersiz. E-postaları uygulamadan kapatabilirsin: Ayarlar → Duyurular."],"de":["Ankündigungs-E-Mails abbestellen","Du erhältst keine Ankündigungen mehr per E-Mail. Sicherheits-E-Mails wie das Zurücksetzen des Passworts kommen weiterhin.","E-Mails abbestellen","Erledigt. Du erhältst keine Ankündigungs-E-Mails mehr.","Dieser Link ist ungültig. Du kannst die E-Mails in der App abschalten: Einstellungen → Ankündigungen."],"fr":["Ne plus recevoir d'annonces par e-mail","Vous ne recevrez plus d'annonces par e-mail. Les e-mails de sécurité, comme la réinitialisation du mot de passe, restent envoyés.","Arrêter les e-mails","C'est fait. Vous ne recevrez plus d'annonces par e-mail.","Ce lien n'est pas valide. Vous pouvez désactiver les e-mails dans l'application : Paramètres → Annonces."],"es":["Dejar de recibir anuncios por correo","Ya no recibirás anuncios por correo. Los correos de seguridad, como el cambio de contraseña, se seguirán enviando.","Detener correos","Listo. Ya no recibirás anuncios por correo.","Este enlace no es válido. Puedes desactivar los correos en la app: Ajustes → Anuncios."],"ru":["Отключить письма с объявлениями","Объявления больше не будут приходить на почту. Письма о безопасности, например для сброса пароля, останутся.","Отключить письма","Готово. Письма с объявлениями больше не придут.","Ссылка недействительна. Письма можно отключить в приложении: Настройки → Объявления."],"ar":["إيقاف رسائل الإعلانات","لن تصلك الإعلانات عبر البريد بعد الآن. ستستمر رسائل الأمان مثل إعادة تعيين كلمة المرور.","إيقاف الرسائل","تم. لن تصلك رسائل الإعلانات بعد الآن.","هذا الرابط غير صالح. يمكنك إيقاف الرسائل من التطبيق: الإعدادات ← الإعلانات."]};
+  var lang = (navigator.language || 'en').slice(0, 2);
+  var t = T[lang] || T.en;
+  var el = function (id) { return document.getElementById(id); };
+  if (lang === 'ar') el('unsub').dir = 'rtl';
+  el('u-title').textContent = t[0]; el('u-text').textContent = t[1]; el('u-btn').textContent = t[2];
+  var token = new URLSearchParams(location.search).get('t') || '';
+  var end = function (msg) { el('u-text').textContent = msg; el('u-btn').style.display = 'none'; };
+  if (!/^[0-9a-f-]{36}$/i.test(token)) { end(t[4]); return; }
+  el('u-btn').onclick = function () {
+    el('u-btn').disabled = true;
+    fetch('https://qdizonkrsvcyjqjxcmxp.supabase.co/rest/v1/rpc/announcement_unsubscribe', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', apikey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFkaXpvbmtyc3ZjeWpxanhjbXhwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTQ4NTAxNzMsImV4cCI6MjExMDQyNjE3M30.46cmHr3E8nWoEGK1vgyz-vSKjzAXQiQmcP70_8K89R8' },
+      body: JSON.stringify({ p_token: token })
+    }).then(function (r) { return r.json(); }).then(function (ok) { end(ok === true ? t[3] : t[4]); }, function () { el('u-btn').disabled = false; });
+  };
+})();
+</script>

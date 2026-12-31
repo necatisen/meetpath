@@ -10,7 +10,7 @@ title: MeetPath – KVKK Aydınlatma Metni / Personal Data Notice
 
 ## MeetPath Personal Data Notice (KVKK)
 
-Last updated: 20.11.2026
+Last updated: 01.01.2027
 
 This notice is provided under Article 10 of the Turkish Personal Data Protection Law No. 6698 ("KVKK") to inform users of the MeetPath app.
 
@@ -29,7 +29,7 @@ Necati Şen ("MeetPath"). Contact: SupportMeetPath@gmail.com
 
 
 ### 3. Purposes
-Creating and managing your account; matching users and enabling messaging; preventing fake profiles, fraud and abuse; enforcing the 18+ age limit; handling reports and moderating content; sending notifications; information security; meeting legal obligations and requests from competent authorities.
+Creating and managing your account; matching users and enabling messaging; preventing fake profiles, fraud and abuse; enforcing the 18+ age limit; handling reports and moderating content; sending notifications; sending announcements about new versions and the service; information security; meeting legal obligations and requests from competent authorities.
 
 
 ### 4. Legal grounds (KVKK Art. 5 and 6)
@@ -65,7 +65,7 @@ Send your request from your registered email address to SupportMeetPath@gmail.co
 
 ## MeetPath KVKK Aydınlatma Metni
 
-Son güncelleme: 20.11.2026
+Son güncelleme: 01.01.2027
 
 Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun ("KVKK") 10. maddesi uyarınca, MeetPath uygulamasını kullanan kişileri bilgilendirmek amacıyla hazırlanmıştır.
 
@@ -84,7 +84,7 @@ Necati Şen ("MeetPath"). İletişim: SupportMeetPath@gmail.com
 
 
 ### 3. İşleme amaçları
-Üyelik oluşturma ve yönetme; kullanıcıları eşleştirme ve mesajlaşmayı sağlama; sahte profil, dolandırıcılık ve kötüye kullanımı önleme; 18 yaş sınırını uygulama; şikâyetleri inceleme ve içerik denetimi; bildirim gönderme; bilgi güvenliğini sağlama; yasal yükümlülükleri yerine getirme ve yetkili makamların taleplerini karşılama.
+Üyelik oluşturma ve yönetme; kullanıcıları eşleştirme ve mesajlaşmayı sağlama; sahte profil, dolandırıcılık ve kötüye kullanımı önleme; 18 yaş sınırını uygulama; şikâyetleri inceleme ve içerik denetimi; bildirim gönderme; yeni sürüm ve hizmet duyurularını iletme; bilgi güvenliğini sağlama; yasal yükümlülükleri yerine getirme ve yetkili makamların taleplerini karşılama.
 
 
 ### 4. Hukuki sebepler (KVKK m. 5 ve 6)
