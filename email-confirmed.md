@@ -126,4 +126,4 @@ Si ya confirmaste tu correo, inicia sesión en la app. Si no, pide un nuevo corr
 
 ---
 
-birthchathelp@gmail.com
+SupportMeetPath@gmail.com

@@ -16,7 +16,7 @@ This notice is provided under Article 10 of the Turkish Personal Data Protection
 
 
 ### 1. Data controller
-Necati Şen ("MeetPath"). Contact: birthchathelp@gmail.com
+Necati Şen ("MeetPath"). Contact: SupportMeetPath@gmail.com
 
 
 ### 2. Personal data processed
@@ -57,7 +57,7 @@ You may learn whether your data is processed, request information, learn the pur
 
 
 ### 9. Applications
-Send your request from your registered email address to birthchathelp@gmail.com. Requests are answered free of charge within 30 days.
+Send your request from your registered email address to SupportMeetPath@gmail.com. Requests are answered free of charge within 30 days.
 
 ---
 
@@ -71,7 +71,7 @@ Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun ("KVKK") 10. 
 
 
 ### 1. Veri sorumlusu
-Necati Şen ("MeetPath"). İletişim: birthchathelp@gmail.com
+Necati Şen ("MeetPath"). İletişim: SupportMeetPath@gmail.com
 
 
 ### 2. İşlenen kişisel veriler
@@ -112,4 +112,4 @@ Kişisel verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, iş
 
 
 ### 9. Başvuru
-Taleplerinizi kayıtlı e-posta adresinizden birthchathelp@gmail.com adresine iletebilirsiniz. Başvurular en geç 30 gün içinde ücretsiz olarak sonuçlandırılır.
+Taleplerinizi kayıtlı e-posta adresinizden SupportMeetPath@gmail.com adresine iletebilirsiniz. Başvurular en geç 30 gün içinde ücretsiz olarak sonuçlandırılır.

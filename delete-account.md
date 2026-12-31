@@ -15,7 +15,7 @@ title: MeetPath – Delete your account
 2. Go to **Profile → Settings (⚙️)**.
 3. Tap **Delete Account** and confirm.
 
-**Without the app:** send an email to **birthchathelp@gmail.com** from the address you registered with, with the subject *"Delete my account"*. We delete the account within 7 days and confirm by email.
+**Without the app:** send an email to **SupportMeetPath@gmail.com** from the address you registered with, with the subject *"Delete my account"*. We delete the account within 7 days and confirm by email.
 
 **What is deleted:** your account, profile details, photos, messages, likes, matches, visitor records, push tokens and face-verification images.
 **What may be kept:** records we must keep by law (for example, reports about rule violations) for up to 6 months; encrypted backups are purged within 30 days.
@@ -31,7 +31,7 @@ title: MeetPath – Delete your account
 2. **Profil → Ayarlar (⚙️)** bölümüne gidin.
 3. **Hesabı Sil**'e dokunun ve onaylayın.
 
-**Uygulamaya erişemiyorsanız:** kayıtlı e-posta adresinizden **birthchathelp@gmail.com** adresine *"Hesabımı sil"* konulu bir e-posta gönderin. Hesabınız 7 gün içinde silinir ve size e-postayla bilgi verilir.
+**Uygulamaya erişemiyorsanız:** kayıtlı e-posta adresinizden **SupportMeetPath@gmail.com** adresine *"Hesabımı sil"* konulu bir e-posta gönderin. Hesabınız 7 gün içinde silinir ve size e-postayla bilgi verilir.
 
 **Silinenler:** hesabınız, profil bilgileriniz, fotoğraflarınız, mesajlarınız, beğenileriniz, eşleşmeleriniz, ziyaretçi kayıtlarınız, bildirim anahtarlarınız ve yüz doğrulama görüntüleriniz.
 **Saklanabilecekler:** yasal olarak tutmamız gereken kayıtlar (ör. kural ihlali şikâyetleri) en fazla 6 ay; şifreli yedekler 30 gün içinde temizlenir.

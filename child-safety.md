@@ -29,7 +29,7 @@ MeetPath is only for people aged 18 and over. A date of birth is required at sig
 
 ### 4. Reporting
 - In the app: use "Report" and "Block" on a user's profile or in the chat screen.
-- By email: birthchathelp@gmail.com (subject: "Child safety").
+- By email: SupportMeetPath@gmail.com (subject: "Child safety").
 Child-safety reports are prioritised and reviewed within 24 hours.
 
 
@@ -42,7 +42,7 @@ We comply with applicable child-safety laws and cooperate with law enforcement.
 
 
 ### 7. Contact
-For questions about our child-safety practices: birthchathelp@gmail.com
+For questions about our child-safety practices: SupportMeetPath@gmail.com
 
 ---
 
@@ -69,7 +69,7 @@ MeetPath yalnızca 18 yaş ve üzeri kişiler içindir. Kayıt sırasında doğu
 
 ### 4. Bildirme
 - Uygulama içinde: kullanıcının profilinden veya sohbet ekranından "Şikâyet et" ve "Engelle" seçenekleriyle.
-- E-posta ile: birthchathelp@gmail.com (konu: "Çocuk güvenliği").
+- E-posta ile: SupportMeetPath@gmail.com (konu: "Çocuk güvenliği").
 Çocuk güvenliğiyle ilgili bildirimler önceliklidir ve 24 saat içinde incelenir.
 
 
@@ -82,7 +82,7 @@ CSAE/CSAM içeren veya buna yönelik her içerik kaldırılır, ilgili hesap kal
 
 
 ### 7. İletişim
-Çocuk güvenliği uygulamalarımız hakkındaki sorular için: birthchathelp@gmail.com
+Çocuk güvenliği uygulamalarımız hakkındaki sorular için: SupportMeetPath@gmail.com
 
 ---
 
@@ -109,7 +109,7 @@ MeetPath ist nur für Personen ab 18 Jahren. Bei der Registrierung ist das Gebur
 
 ### 4. Melden
 - In der App: über „Melden“ und „Blockieren“ im Profil oder im Chat.
-- Per E-Mail: birthchathelp@gmail.com (Betreff: „Kinderschutz“).
+- Per E-Mail: SupportMeetPath@gmail.com (Betreff: „Kinderschutz“).
 Meldungen zum Kinderschutz haben Vorrang und werden innerhalb von 24 Stunden geprüft.
 
 
@@ -122,7 +122,7 @@ Wir halten die geltenden Kinderschutzgesetze ein und arbeiten mit Strafverfolgun
 
 
 ### 7. Kontakt
-Fragen zu unseren Kinderschutzmaßnahmen: birthchathelp@gmail.com
+Fragen zu unseren Kinderschutzmaßnahmen: SupportMeetPath@gmail.com
 
 ---
 
@@ -149,7 +149,7 @@ MeetPath est réservée aux personnes de 18 ans et plus. La date de naissance es
 
 ### 4. Signalement
 - Dans l'application : « Signaler » et « Bloquer » depuis le profil ou la conversation.
-- Par e-mail : birthchathelp@gmail.com (objet : « Sécurité des enfants »).
+- Par e-mail : SupportMeetPath@gmail.com (objet : « Sécurité des enfants »).
 Les signalements liés à la sécurité des enfants sont prioritaires et traités sous 24 heures.
 
 
@@ -162,7 +162,7 @@ Nous respectons les lois applicables en matière de protection de l'enfance et c
 
 
 ### 7. Contact
-Pour toute question sur nos pratiques de sécurité des enfants : birthchathelp@gmail.com
+Pour toute question sur nos pratiques de sécurité des enfants : SupportMeetPath@gmail.com
 
 ---
 
@@ -189,7 +189,7 @@ MeetPath es solo para mayores de 18 años. Se pide la fecha de nacimiento al reg
 
 ### 4. Denuncias
 - En la app: con «Denunciar» y «Bloquear» en el perfil del usuario o en el chat.
-- Por correo: birthchathelp@gmail.com (asunto: «Seguridad infantil»).
+- Por correo: SupportMeetPath@gmail.com (asunto: «Seguridad infantil»).
 Las denuncias de seguridad infantil tienen prioridad y se revisan en 24 horas.
 
 
@@ -202,7 +202,7 @@ Cumplimos las leyes de protección infantil aplicables y colaboramos con las fue
 
 
 ### 7. Contacto
-Para preguntas sobre nuestras prácticas de seguridad infantil: birthchathelp@gmail.com
+Para preguntas sobre nuestras prácticas de seguridad infantil: SupportMeetPath@gmail.com
 
 ---
 
@@ -229,7 +229,7 @@ MeetPath предназначен только для лиц от 18 лет. П�
 
 ### 4. Как сообщить
 - В приложении: «Пожаловаться» и «Заблокировать» в профиле пользователя или в чате.
-- По почте: birthchathelp@gmail.com (тема: «Безопасность детей»).
+- По почте: SupportMeetPath@gmail.com (тема: «Безопасность детей»).
 Жалобы, связанные с безопасностью детей, рассматриваются в приоритетном порядке в течение 24 часов.
 
 
@@ -242,7 +242,7 @@ MeetPath предназначен только для лиц от 18 лет. П�
 
 
 ### 7. Контакты
-Вопросы о наших мерах по защите детей: birthchathelp@gmail.com
+Вопросы о наших мерах по защите детей: SupportMeetPath@gmail.com
 
 ---
 
@@ -270,7 +270,7 @@ MeetPath предназначен только для лиц от 18 лет. П�
 
 ### 4. الإبلاغ
 - داخل التطبيق: عبر خياري «إبلاغ» و«حظر» في الملف الشخصي أو في المحادثة.
-- عبر البريد: birthchathelp@gmail.com (الموضوع: «سلامة الأطفال»).
+- عبر البريد: SupportMeetPath@gmail.com (الموضوع: «سلامة الأطفال»).
 تحظى البلاغات المتعلقة بسلامة الأطفال بالأولوية وتُراجع خلال 24 ساعة.
 
 
@@ -283,6 +283,6 @@ MeetPath предназначен только для лиц от 18 лет. П�
 
 
 ### 7. التواصل
-للاستفسار عن ممارساتنا في سلامة الأطفال: birthchathelp@gmail.com
+للاستفسار عن ممارساتنا في سلامة الأطفال: SupportMeetPath@gmail.com
 
 </div>

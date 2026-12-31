@@ -13,4 +13,4 @@ Meet face-verified real people, see your match score and chat safely.
 - [KVKK Aydınlatma Metni / Personal Data Notice](./kvkk)
 - [Açık Rıza Metni / Explicit Consent](./explicit-consent)
 
-Contact / İletişim: **birthchathelp@gmail.com**
+Contact / İletişim: **SupportMeetPath@gmail.com**

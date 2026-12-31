@@ -12,7 +12,7 @@ title: MeetPath – Açık Rıza Metni / Explicit Consent
 
 Last updated: 20.11.2026
 
-I have read the KVKK Personal Data Notice. I give my explicit consent to the processing below by confirming it separately on the relevant screen. I can withdraw my consent at any time by writing to birthchathelp@gmail.com or by deleting my account; withdrawal does not affect processing carried out before.
+I have read the KVKK Personal Data Notice. I give my explicit consent to the processing below by confirming it separately on the relevant screen. I can withdraw my consent at any time by writing to SupportMeetPath@gmail.com or by deleting my account; withdrawal does not affect processing carried out before.
 
 
 ### 1. Transfer abroad
@@ -34,7 +34,7 @@ If I add religion to my profile, I consent to it being shown to other users on m
 
 Son güncelleme: 20.11.2026
 
-KVKK Aydınlatma Metni’ni okudum. Aşağıdaki işlemlere, ilgili ekranda ayrıca onay vererek açık rıza veriyorum. Rızamı istediğim zaman birthchathelp@gmail.com adresine yazarak veya hesabımı silerek geri alabilirim; geri alma, önceki işlemleri etkilemez.
+KVKK Aydınlatma Metni’ni okudum. Aşağıdaki işlemlere, ilgili ekranda ayrıca onay vererek açık rıza veriyorum. Rızamı istediğim zaman SupportMeetPath@gmail.com adresine yazarak veya hesabımı silerek geri alabilirim; geri alma, önceki işlemleri etkilemez.
 
 
 ### 1. Yurt dışına aktarım
