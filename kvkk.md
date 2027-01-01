@@ -23,7 +23,7 @@ Necati Şen ("MeetPath"). Contact: SupportMeetPath@gmail.com
 - Identity and contact: name, username, email address.
 - Profile: age/birth year, gender, country/city, height, weight, education, profession, habits, relationship goal, bio, photos.
 - Special categories (only with your explicit consent): religion (optional field) and biometric data processed during face verification (selfie). The selfie is not stored; only the verification result is kept.
-- Communications: messages (stored encrypted), photos shared in chats, likes, matches, visits, blocks and reports.
+- Communications: messages (stored encrypted), photos shared in chats, likes, matches, visits, blocks, reports and feedback sent to us.
 - Security: session records, notification token, app version, error logs, consent records.
 - Location (if you allow it): approximate location to show people nearby.
 
@@ -78,7 +78,7 @@ Necati Şen ("MeetPath"). İletişim: SupportMeetPath@gmail.com
 - Kimlik ve iletişim: ad soyad, kullanıcı adı, e-posta adresi.
 - Profil: yaş/doğum yılı, cinsiyet, ülke/şehir, boy, kilo, eğitim, meslek, alışkanlıklar, ilişki hedefi, biyografi, fotoğraflar.
 - Özel nitelikli veriler (yalnızca açık rızanızla): din bilgisi (isteğe bağlı alan) ve yüz doğrulamasında işlenen biyometrik veri (selfie). Selfie saklanmaz; yalnızca doğrulama sonucu tutulur.
-- İletişim içerikleri: mesajlar (şifreli saklanır), sohbette paylaşılan fotoğraflar, beğeniler, eşleşmeler, ziyaretler, engelleme ve şikâyetler.
+- İletişim içerikleri: mesajlar (şifreli saklanır), sohbette paylaşılan fotoğraflar, beğeniler, eşleşmeler, ziyaretler, engelleme ve şikâyetler, bize gönderilen bildirim ve görüşler.
 - İşlem güvenliği: oturum kayıtları, bildirim anahtarı, uygulama sürümü, hata kayıtları, onay kayıtları.
 - Konum (izin verirseniz): yakındaki kişileri göstermek için yaklaşık konum.
 

@@ -4,13 +4,15 @@ title: MeetPath – Child Safety Standards
 
 # MeetPath – Child Safety Standards
 
+These standards apply to the Android app **MeetPath: Dating, Chat & Plans** (`com.necatisen.birthchat`) by the developer **necatisen** on Google Play. Child safety contact: SupportMeetPath@gmail.com
+
 [English](#en) · [Türkçe](#tr) · [Deutsch](#de) · [Français](#fr) · [Español](#es) · [Русский](#ru) · [العربية](#ar)
 
 <a id="en"></a>
 
 ## MeetPath Child Safety Standards
 
-Last updated: 18.11.2026
+Last updated: 01.01.2027
 
 
 ### 1. Zero tolerance
@@ -28,6 +30,7 @@ MeetPath is only for people aged 18 and over. A date of birth is required at sig
 
 
 ### 4. Reporting
+- In the app: Settings → Help & Support → "Report a child safety concern", without leaving the app.
 - In the app: use "Report" and "Block" on a user's profile or in the chat screen.
 - By email: SupportMeetPath@gmail.com (subject: "Child safety").
 Child-safety reports are prioritised and reviewed within 24 hours.
@@ -50,7 +53,7 @@ For questions about our child-safety practices: SupportMeetPath@gmail.com
 
 ## MeetPath Çocuk Güvenliği Standartları
 
-Son güncelleme: 18.11.2026
+Son güncelleme: 01.01.2027
 
 
 ### 1. Sıfır tolerans
@@ -68,6 +71,7 @@ MeetPath yalnızca 18 yaş ve üzeri kişiler içindir. Kayıt sırasında doğu
 
 
 ### 4. Bildirme
+- Uygulama içinde: Ayarlar → Yardım & Destek → "Çocuk güvenliği bildir" formuyla, uygulamadan çıkmadan.
 - Uygulama içinde: kullanıcının profilinden veya sohbet ekranından "Şikâyet et" ve "Engelle" seçenekleriyle.
 - E-posta ile: SupportMeetPath@gmail.com (konu: "Çocuk güvenliği").
 Çocuk güvenliğiyle ilgili bildirimler önceliklidir ve 24 saat içinde incelenir.
@@ -90,7 +94,7 @@ CSAE/CSAM içeren veya buna yönelik her içerik kaldırılır, ilgili hesap kal
 
 ## MeetPath Kinderschutzstandards
 
-Zuletzt aktualisiert: 18.11.2026
+Zuletzt aktualisiert: 01.01.2027
 
 
 ### 1. Null Toleranz
@@ -108,6 +112,7 @@ MeetPath ist nur für Personen ab 18 Jahren. Bei der Registrierung ist das Gebur
 
 
 ### 4. Melden
+- In der App: Einstellungen → Hilfe & Support → „Kinderschutz-Anliegen melden“, ohne die App zu verlassen.
 - In der App: über „Melden“ und „Blockieren“ im Profil oder im Chat.
 - Per E-Mail: SupportMeetPath@gmail.com (Betreff: „Kinderschutz“).
 Meldungen zum Kinderschutz haben Vorrang und werden innerhalb von 24 Stunden geprüft.
@@ -130,7 +135,7 @@ Fragen zu unseren Kinderschutzmaßnahmen: SupportMeetPath@gmail.com
 
 ## Normes de sécurité des enfants de MeetPath
 
-Dernière mise à jour : 18.11.2026
+Dernière mise à jour : 01.01.2027
 
 
 ### 1. Tolérance zéro
@@ -148,6 +153,7 @@ MeetPath est réservée aux personnes de 18 ans et plus. La date de naissance es
 
 
 ### 4. Signalement
+- Dans l'application : Paramètres → Aide et assistance → « Signaler un problème de sécurité des enfants », sans quitter l'application.
 - Dans l'application : « Signaler » et « Bloquer » depuis le profil ou la conversation.
 - Par e-mail : SupportMeetPath@gmail.com (objet : « Sécurité des enfants »).
 Les signalements liés à la sécurité des enfants sont prioritaires et traités sous 24 heures.
@@ -170,7 +176,7 @@ Pour toute question sur nos pratiques de sécurité des enfants : SupportMeetPat
 
 ## Normas de seguridad infantil de MeetPath
 
-Última actualización: 18.11.2026
+Última actualización: 01.01.2027
 
 
 ### 1. Tolerancia cero
@@ -188,6 +194,7 @@ MeetPath es solo para mayores de 18 años. Se pide la fecha de nacimiento al reg
 
 
 ### 4. Denuncias
+- En la app: Ajustes → Ayuda y soporte → «Denunciar un problema de seguridad infantil», sin salir de la app.
 - En la app: con «Denunciar» y «Bloquear» en el perfil del usuario o en el chat.
 - Por correo: SupportMeetPath@gmail.com (asunto: «Seguridad infantil»).
 Las denuncias de seguridad infantil tienen prioridad y se revisan en 24 horas.
@@ -210,7 +217,7 @@ Para preguntas sobre nuestras prácticas de seguridad infantil: SupportMeetPath@
 
 ## Стандарты безопасности детей MeetPath
 
-Последнее обновление: 18.11.2026
+Последнее обновление: 01.01.2027
 
 
 ### 1. Нулевая терпимость
@@ -228,6 +235,7 @@ MeetPath предназначен только для лиц от 18 лет. П�
 
 
 ### 4. Как сообщить
+- В приложении: Настройки → Помощь и поддержка → «Сообщить об угрозе безопасности детей», не выходя из приложения.
 - В приложении: «Пожаловаться» и «Заблокировать» в профиле пользователя или в чате.
 - По почте: SupportMeetPath@gmail.com (тема: «Безопасность детей»).
 Жалобы, связанные с безопасностью детей, рассматриваются в приоритетном порядке в течение 24 часов.
@@ -251,7 +259,7 @@ MeetPath предназначен только для лиц от 18 лет. П�
 
 ## معايير سلامة الأطفال في MeetPath
 
-آخر تحديث: 18.11.2026
+آخر تحديث: 01.01.2027
 
 
 ### 1. عدم التسامح مطلقًا
@@ -269,6 +277,7 @@ MeetPath предназначен только для лиц от 18 лет. П�
 
 
 ### 4. الإبلاغ
+- داخل التطبيق: الإعدادات ← المساعدة والدعم ← «الإبلاغ عن مشكلة تتعلق بسلامة الأطفال»، دون مغادرة التطبيق.
 - داخل التطبيق: عبر خياري «إبلاغ» و«حظر» في الملف الشخصي أو في المحادثة.
 - عبر البريد: SupportMeetPath@gmail.com (الموضوع: «سلامة الأطفال»).
 تحظى البلاغات المتعلقة بسلامة الأطفال بالأولوية وتُراجع خلال 24 ساعة.

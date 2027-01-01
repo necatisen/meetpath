@@ -21,7 +21,7 @@ This policy explains how your personal data is processed when you use the MeetPa
 - Account: email address and password (stored encrypted); your Google account details if you sign in with Google.
 - Profile: information you enter such as name, username, date of birth, gender, height, weight, country/city, education, profession, habits, religion and relationship goal, plus your bio and photos.
 - Location: if you allow it, your approximate location to show people nearby.
-- Communication: messages, photos you share in chats, likes, matches, profile visits, blocks and reports.
+- Communication: messages, photos you share in chats, likes, matches, profile visits, blocks, reports and feedback you send us.
 - Face verification (with your explicit consent): your selfie and the frames captured during the liveness steps. Face detection runs on your phone (Google ML Kit); on our server the selfie is processed in memory only at the moment of verification and is not stored. Only the result (the badge) is kept.
 - Device: push notification token, language preference and app error logs.
 
@@ -78,7 +78,7 @@ Bu politika, MeetPath mobil uygulamasını kullandığınızda kişisel verileri
 - Hesap: e-posta adresi ve şifre (şifre şifrelenmiş olarak saklanır), Google ile girişte Google hesap bilgileriniz.
 - Profil: ad, kullanıcı adı, doğum tarihi, cinsiyet, boy, kilo, ülke/şehir, eğitim, meslek, alışkanlıklar, din ve ilişki hedefi gibi sizin girdiğiniz bilgiler, biyografi ve fotoğraflar.
 - Konum: izin verirseniz, yakındaki kişileri göstermek için yaklaşık konumunuz.
-- İletişim: mesajlar, mesajlarda paylaştığınız fotoğraflar, beğeniler, eşleşmeler, profil ziyaretleri, engelleme ve şikâyet kayıtları.
+- İletişim: mesajlar, mesajlarda paylaştığınız fotoğraflar, beğeniler, eşleşmeler, profil ziyaretleri, engelleme ve şikâyet kayıtları, bize gönderdiğiniz bildirim ve görüşler.
 - Yüz doğrulama (açık rızanızla): selfie ve canlılık adımlarında çekilen kareler. Yüz algılama telefonunuzda (Google ML Kit) yapılır; selfie sunucuda yalnızca doğrulama anında bellekte işlenir ve saklanmaz. Saklanan tek bilgi doğrulama sonucudur (rozet).
 - Cihaz: bildirim gönderebilmek için bildirim anahtarı (push token), dil tercihi ve uygulama hata kayıtları.
 
@@ -135,7 +135,7 @@ Diese Erklärung beschreibt, wie deine personenbezogenen Daten bei der Nutzung d
 - Konto: E-Mail-Adresse und Passwort (verschlüsselt gespeichert); bei Google-Anmeldung deine Google-Kontodaten.
 - Profil: von dir eingegebene Angaben wie Name, Benutzername, Geburtsdatum, Geschlecht, Größe, Gewicht, Land/Stadt, Bildung, Beruf, Gewohnheiten, Religion und Beziehungsziel sowie Bio und Fotos.
 - Standort: mit deiner Erlaubnis dein ungefährer Standort, um Personen in der Nähe anzuzeigen.
-- Kommunikation: Nachrichten, in Chats geteilte Fotos, Likes, Matches, Profilbesuche, Blockierungen und Meldungen.
+- Kommunikation: Nachrichten, in Chats geteilte Fotos, Likes, Matches, Profilbesuche, Blockierungen, Meldungen und Feedback an uns.
 - Gesichtsverifizierung (mit deiner ausdrücklichen Einwilligung): dein Selfie und die Bilder der Lebendigkeitsschritte. Die Gesichtserkennung läuft auf deinem Handy (Google ML Kit); auf unserem Server wird das Selfie nur im Moment der Prüfung im Arbeitsspeicher verarbeitet und nicht gespeichert. Gespeichert wird nur das Ergebnis (das Abzeichen).
 - Gerät: Push-Token, Spracheinstellung und Fehlerprotokolle der App.
 
@@ -192,7 +192,7 @@ Cette politique explique comment vos données personnelles sont traitées lorsqu
 - Compte : adresse e-mail et mot de passe (stocké chiffré) ; vos informations Google si vous vous connectez avec Google.
 - Profil : informations que vous saisissez (nom, nom d'utilisateur, date de naissance, genre, taille, poids, pays/ville, études, profession, habitudes, religion, objectif de relation), votre bio et vos photos.
 - Localisation : si vous l'autorisez, votre position approximative pour afficher les personnes proches.
-- Communications : messages, photos partagées, likes, matchs, visites de profil, blocages et signalements.
+- Communications : messages, photos partagées, likes, matchs, visites de profil, blocages, signalements et messages envoyés à notre équipe.
 - Vérification faciale (avec votre consentement explicite) : votre selfie et les images des étapes de détection de présence. La détection du visage se fait sur votre téléphone (Google ML Kit) ; sur notre serveur, le selfie est traité uniquement en mémoire au moment de la vérification et n'est pas conservé. Seul le résultat (le badge) est conservé.
 - Appareil : jeton de notification, langue et journaux d'erreurs de l'application.
 
@@ -249,7 +249,7 @@ Esta política explica cómo se tratan tus datos personales al usar la app MeetP
 - Cuenta: correo electrónico y contraseña (guardada cifrada); tus datos de Google si inicias sesión con Google.
 - Perfil: datos que introduces como nombre, usuario, fecha de nacimiento, género, altura, peso, país/ciudad, estudios, profesión, hábitos, religión y objetivo de relación, además de tu biografía y fotos.
 - Ubicación: si lo permites, tu ubicación aproximada para mostrar personas cercanas.
-- Comunicaciones: mensajes, fotos compartidas, me gusta, matches, visitas al perfil, bloqueos y denuncias.
+- Comunicaciones: mensajes, fotos compartidas, me gusta, matches, visitas al perfil, bloqueos, denuncias y comentarios que nos envías.
 - Verificación facial (con tu consentimiento explícito): tu selfie y las imágenes de los pasos de prueba de vida. La detección facial se hace en tu móvil (Google ML Kit); en nuestro servidor el selfie solo se procesa en memoria en el momento de la verificación y no se guarda. Solo se conserva el resultado (la insignia).
 - Dispositivo: token de notificaciones, idioma y registros de errores de la app.
 
@@ -306,7 +306,7 @@ Podemos actualizar esta política y anunciaremos los cambios importantes en la a
 - Аккаунт: адрес электронной почты и пароль (хранится в зашифрованном виде); данные Google при входе через Google.
 - Профиль: введённые вами сведения — имя, имя пользователя, дата рождения, пол, рост, вес, страна/город, образование, профессия, привычки, религия и цель знакомства, а также описание и фотографии.
 - Местоположение: с вашего разрешения — приблизительное местоположение, чтобы показывать людей рядом.
-- Общение: сообщения, фото в чатах, лайки, совпадения, просмотры профиля, блокировки и жалобы.
+- Общение: сообщения, фото в чатах, лайки, совпадения, просмотры профиля, блокировки, жалобы и обращения к нам.
 - Проверка лица (с вашего явного согласия): селфи и кадры шагов проверки живости. Распознавание лица выполняется на телефоне (Google ML Kit); на сервере селфи обрабатывается только в памяти в момент проверки и не сохраняется. Сохраняется только результат (значок).
 - Устройство: токен push-уведомлений, язык и журналы ошибок приложения.
 
@@ -364,7 +364,7 @@ MeetPath не предназначен для лиц младше 18 лет. Т�
 - الحساب: البريد الإلكتروني وكلمة المرور (تُحفظ مشفّرة)؛ وبيانات حساب Google عند تسجيل الدخول عبره.
 - الملف الشخصي: ما تدخله من اسم واسم مستخدم وتاريخ ميلاد وجنس وطول ووزن ودولة/مدينة وتعليم ومهنة وعادات ودين وهدف العلاقة، إضافة إلى النبذة والصور.
 - الموقع: بإذنك، موقعك التقريبي لعرض الأشخاص القريبين.
-- التواصل: الرسائل والصور المرسلة في المحادثات والإعجابات والتطابقات وزيارات الملف والحظر والبلاغات.
+- التواصل: الرسائل والصور المرسلة في المحادثات والإعجابات والتطابقات وزيارات الملف والحظر والبلاغات والملاحظات التي ترسلها إلينا.
 - توثيق الوجه (بموافقتك الصريحة): صورتك الذاتية واللقطات أثناء خطوات اختبار الحيوية. يتم اكتشاف الوجه على هاتفك (Google ML Kit)، وعلى خادمنا تُعالَج الصورة في الذاكرة فقط لحظة التحقق ولا تُحفظ. يُحفظ فقط الناتج (الشارة).
 - الجهاز: رمز الإشعارات واللغة وسجلات أخطاء التطبيق.
 
